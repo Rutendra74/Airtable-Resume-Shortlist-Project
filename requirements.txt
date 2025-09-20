@@ -1,0 +1,4 @@
+pyairtable 
+dotenv
+ollama
+subprocess
